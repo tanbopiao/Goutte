@@ -115,3 +115,10 @@ Goutte is licensed under the MIT license.
 .. _`DomCrawler`: https://symfony.com/doc/current/components/dom_crawler.html
 .. _`CssSelector`: https://symfony.com/doc/current/components/css_selector.html
 .. _`HttpClient`: https://symfony.com/doc/current/components/http_client.html
+
+---
+
+## 保存价值与利用方案（元枢体系收编备注）
+
+- **保存价值**：9162★ 的高星仓库，PHP 爬虫，官方弃用；采集线网页抓取参照。上游已实质停更，属高价值无人接盘仓库；许可 MIT，档位「纯引用」。
+- **利用方案**：按「纯引用」档位归档；元枢体系按需参照其设计与实现，后续可结合业务线做深读或适配。
